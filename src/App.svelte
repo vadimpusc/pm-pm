@@ -1,7 +1,7 @@
 <script>
   import { appStore } from './stores.js';
   import { uid, todayISO, formatCurrency, formatDate } from './utils.js';
-  import { onMount, afterUpdate } from 'svelte';
+  import { onMount } from 'svelte';
   import Chart from 'chart.js/auto';
 
   let budgetChartCanvas, taskChartCanvas, crewChartCanvas, supplierChartCanvas;
